@@ -1,0 +1,12 @@
+[package]
+name = "unicode_linebreak"
+version = "0.1.2"
+description = "The Unicode Line Breaking Algorithm (UAX #14)"
+license = "MIT AND Unicode-3.0"
+repository = "https://github.com/supax0/unicode_linebreak"
+
+[package.names]
+ar = "فصل_أسطر_يونيكود"
+
+[lib]
+path = "src/unicode_linebreak.sn"
